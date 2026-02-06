@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body.page {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      rgba(255, 228, 240, 0.75),
+      rgba(243, 221, 255, 0.75)
+    ),
+    url("assets/bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Main card */
+.card {
+  background: rgba(255, 186, 186, 0.957);
+  backdrop-filter: blur(25px);
+  padding: 50px 60px;
+  border-radius: 28px;
+  text-align: center;
+  max-width: 420px;
+  width: 90%;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  margin: 0 0 20px;
+  color: #f2568a;
+  font-size: 32px;
+}
+
+p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.primary-btn {
+  background: #ff4d88;
+  color: white;
+  border: none;
+  padding: 15px 38px;
+  border-radius: 40px;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.primary-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(255, 77, 136, 0.45);
+}
+
+/* Soft fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.secondary-btn {
+  background: #e5e5e5;
+  color: #444;
+  border: none;
+  padding: 14px 34px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
